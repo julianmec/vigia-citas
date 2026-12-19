@@ -1,0 +1,14 @@
+[
+ {
+  "tipo": "document",
+  "metodo": "GET",
+  "url": "https://agendamiento.dian.gov.co/",
+  "estado": 302
+ },
+ {
+  "tipo": "document",
+  "metodo": "GET",
+  "url": "https://stpaginamantenimiento.z20.web.core.windows.net/",
+  "estado": 200
+ }
+]

@@ -1,0 +1,17 @@
+{
+  "hora": "19 de dic, 09:38 a. m.",
+  "url": "https://agendamiento.dian.gov.co/",
+  "prueba": false,
+  "pasos": [
+    {
+      "paso": "agendar",
+      "encontrado": false,
+      "pantalla": []
+    }
+  ],
+  "veredicto": "paso-no-encontrado",
+  "detalle": "No encontré el paso \"agendar\".",
+  "estadoHttp": 200,
+  "textoPagina": "EN MANTENIMIENTO Estamos mejorando nuestros procesos para ti",
+  "pantallaFinal": []
+}
